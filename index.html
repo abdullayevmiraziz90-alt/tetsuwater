@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- GOOGLE SEARCH CONSOLE TASDIQLASH TEGI -->
+    <meta name="google-site-verification" content="CgW9SSOMNg7QBa2gU8WmJseIiabqWa8nm5aCSLnPv2g" />
+    <!-- GOOGLE QIDIRUV (SEO) UCHUN MA'LUMOTLAR -->
+    <title>Tetsu Water — Toshkentda toza ichimlik suvi yetkazib berish (100L = 30 000 so'm)</title>
+    <meta name="description" content="Tetsu Water — Toshkent bo'ylab toza ichimlik suvi yetkazib berish xizmati. 50L dan 400L gacha qulay hajmlar. 100 litr suv atigi 30 000 so'm. Buyurtma: +998 78 777 77 97.">
+    <meta name="keywords" content="Tetsu Water, suv yetkazib berish Toshkent, ichimlik suvi, toza suv, arzon suv, suv zavodi, 100 litr suv, доставка воды Ташкент">
+    <meta name="robots" content="index, follow">
+
+    <style>
+        :root {
+            --primary: #0077b6;
+            --secondary: #00b4d8;
+            --light-blue: #90e0ef;
+            --bg-light: #f0f9ff;
+            --dark: #03045e;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            padding: 12px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0, 119, 182, 0.1);
+            gap: 10px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--secondary);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-staff {
+            background: #e0fbfc;
+            color: var(--primary);
+            border: 1.5px solid var(--secondary);
+            padding: 7px 14px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 13px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-staff:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .header-phones {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .header-phones a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .active-order-banner {
+            display: none;
+            background: var(--white);
+            border: 2px solid var(--secondary);
+            border-radius: 22px;
+            padding: 25px;
+            margin: 30px auto 0;
+            max-width: 750px;
+            box-shadow: 0 12px 35px rgba(0, 119, 182, 0.15);
+            text-align: center;
+        }
+
+        .status-pill {
+            display: inline-block;
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 16px;
+            margin: 12px 0;
+        }
+
+        .status-new { background: #fff3cd; color: #856404; }
+        .status-accepted { background: #cce5ff; color: #004085; }
+        .status-done { background: #d4edda; color: #155724; }
+
+        .rating-stars {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .star-btn {
+            background: #fff8e1;
+            border: 2px solid #ffc107;
+            color: #b28704;
+            padding: 10px 18px;
+            border-radius: 14px;
+            font-size: 16px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .star-btn:hover {
+            background: #ffc107;
+            color: #000;
+            transform: scale(1.08);
+        }
+
+        .hero {
+            position: relative;
+            min-height: 92vh;
+            background: linear-gradient(135deg, #023e8a 0%, #0077b6 50%, #00b4d8 100%);
+            color: var(--white);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 120px 20px 150px;
+            overflow: hidden;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            z-index: 2;
+            text-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            z-index: 2;
+            opacity: 0.95;
+        }
+
+        .price-badge {
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid var(--light-blue);
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 35px;
+            z-index: 2;
+            backdrop-filter: blur(5px);
+        }
+
+        .btn-main {
+            background: var(--white);
+            color: var(--primary);
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            transition: 0.3s;
+            z-index: 2;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-main:hover {
+            transform: translateY(-4px);
+            background: var(--light-blue);
+            color: var(--dark);
+        }
+
+        .bubbles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            overflow: hidden;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .bubble {
+            position: absolute;
+            bottom: -100px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            animation: rise 12s infinite ease-in;
+        }
+
+        .bubble:nth-child(1) { width: 40px; height: 40px; left: 10%; animation-duration: 8s; }
+        .bubble:nth-child(2) { width: 20px; height: 20px; left: 25%; animation-duration: 6s; animation-delay: 1s; }
+        .bubble:nth-child(3) { width: 50px; height: 50px; left: 40%; animation-duration: 10s; animation-delay: 2s; }
+        .bubble:nth-child(4) { width: 80px; height: 80px; left: 60%; animation-duration: 13s; }
+        .bubble:nth-child(5) { width: 35px; height: 35px; left: 75%; animation-duration: 7s; animation-delay: 3s; }
+        .bubble:nth-child(6) { width: 60px; height: 60px; left: 88%; animation-duration: 11s; animation-delay: 1s; }
+
+        @keyframes rise {
+            0% { bottom: -100px; transform: translateX(0); }
+            50% { transform: translateX(30px); }
+            100% { bottom: 110%; transform: translateX(-20px); }
+        }
+
+        .waves {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 120px;
+            z-index: 2;
+        }
+
+        .parallax > use {
+            animation: move-forever 25s cubic-bezier(.55,.5,.45,.5) infinite;
+        }
+        .parallax > use:nth-child(1) { animation-delay: -2s; animation-duration: 7s; }
+        .parallax > use:nth-child(2) { animation-delay: -3s; animation-duration: 10s; }
+        .parallax > use:nth-child(3) { animation-delay: -4s; animation-duration: 13s; }
+        .parallax > use:nth-child(4) { animation-delay: -5s; animation-duration: 20s; }
+
+        @keyframes move-forever {
+            0% { transform: translate3d(-90px,0,0); }
+            100% { transform: translate3d(85px,0,0); }
+        }
+
+        .section {
+            padding: 60px 5%;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.4rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #4a6fa5;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 24px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 119, 182, 0.08);
+            border: 2px solid transparent;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: var(--secondary);
+            box-shadow: 0 15px 35px rgba(0, 180, 216, 0.2);
+        }
+
+        .water-drop-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #caf0f8, #00b4d8);
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: var(--white);
+            font-weight: 800;
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .card .rate {
+            font-size: 0.9rem;
+            color: #6c757d;
+            margin-bottom: 15px;
+        }
+
+        .card .price {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .btn-order {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--white);
+            border: none;
+            padding: 13px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.3s;
+            font-size: 1rem;
+        }
+
+        .btn-order:hover {
+            opacity: 0.92;
+            transform: scale(1.02);
+        }
+
+        .btn-order:disabled {
+            background: #90e0ef;
+            cursor: not-allowed;
+        }
+
+        .map-actions {
+            display: flex;
+            gap: 8px;
+            margin: 8px 0;
+        }
+
+        .btn-geo {
+            flex: 1;
+            background: #e0fbfc;
+            color: var(--primary);
+            border: 1.5px solid var(--secondary);
+            padding: 10px 10px;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 0.85rem;
+            transition: 0.3s;
+        }
+
+        .btn-geo:hover {
+            background: #caf0f8;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 6px;
+            margin: 6px 0;
+        }
+
+        .search-box input {
+            flex: 1;
+            margin: 0 !important;
+            padding: 9px 12px !important;
+            font-size: 0.85rem !important;
+        }
+
+        .search-box button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 0 14px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 0.85rem;
+        }
+
+        #orderMap {
+            width: 100%;
+            height: 230px;
+            border-radius: 14px;
+            border: 2px solid #caf0f8;
+            margin: 8px 0 12px;
+            background: #e0fbfc;
+            position: relative;
+            z-index: 1;
+        }
+
+        .map-hint {
+            font-size: 12px;
+            color: #4a6fa5;
+            margin-bottom: 4px;
+            text-align: left;
+        }
+
+        .calculator-box {
+            background: linear-gradient(135deg, #0077b6, #0096c7);
+            border-radius: 30px;
+            padding: 40px;
+            color: var(--white);
+            margin-top: 60px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            box-shadow: 0 15px 40px rgba(0, 119, 182, 0.25);
+        }
+
+        .calc-info { flex: 1; min-width: 280px; }
+        .calc-info h3 { font-size: 2rem; margin-bottom: 10px; }
+
+        .calc-controls {
+            flex: 1;
+            min-width: 280px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 25px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .calc-controls input {
+            width: 100%;
+            padding: 14px;
+            border-radius: 12px;
+            border: none;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin: 10px 0 15px;
+            outline: none;
+        }
+
+        .calc-result {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #caf0f8;
+            margin-bottom: 15px;
+        }
+
+        .contact-section {
+            background: var(--white);
+            border-radius: 30px;
+            padding: 50px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 119, 182, 0.08);
+            margin-top: 40px;
+        }
+
+        .phone-cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .phone-card {
+            background: var(--bg-light);
+            padding: 25px 35px;
+            border-radius: 20px;
+            border: 2px solid var(--light-blue);
+            text-decoration: none;
+            color: var(--dark);
+            transition: 0.3s;
+        }
+
+        .phone-card:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-5px);
+        }
+
+        .phone-card span { display: block; font-size: 0.9rem; opacity: 0.8; margin-bottom: 5px; }
+        .phone-card strong { font-size: 1.4rem; }
+
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 80px;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(3, 4, 94, 0.65);
+            backdrop-filter: blur(5px);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            overflow-y: auto;
+        }
+
+        .modal-content {
+            background: var(--white);
+            padding: 25px 30px;
+            border-radius: 25px;
+            max-width: 520px;
+            width: 100%;
+            position: relative;
+            animation: popIn 0.3s ease;
+            margin: auto;
+        }
+
+        @keyframes popIn {
+            from { transform: scale(0.85); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 28px;
+            cursor: pointer;
+            color: #6c757d;
+        }
+
+        .modal-content h3 {
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-size: 1.4rem;
+        }
+
+        .modal-content input {
+            width: 100%;
+            padding: 11px 14px;
+            margin: 6px 0;
+            border: 2px solid #e0fbfc;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            outline: none;
+        }
+
+        .staff-order-card {
+            background: #f8fdff;
+            border: 1.5px solid #90e0ef;
+            border-radius: 16px;
+            padding: 15px;
+            margin-bottom: 12px;
+            text-align: left;
+        }
+
+        .staff-order-card.closed-order {
+            background: #f1f8f3;
+            border-color: #a3cfbb;
+            opacity: 0.85;
+        }
+
+        .staff-btns {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .btn-accept {
+            flex: 1;
+            background: #ffc107;
+            color: #000;
+            border: none;
+            padding: 9px;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .btn-done {
+            flex: 1;
+            background: #198754;
+            color: #fff;
+            border: none;
+            padding: 9px;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            nav { display: none; }
+            .hero h1 { font-size: 2.2rem; }
+            .header-phones { display: none; }
+            .modal-content { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">💧 TETSU <span>WATER</span></a>
+        <nav>
+            <a href="#mahsulotlar">Hajmlar</a>
+            <a href="#kalkulyator">Kalkulyator</a>
+            <a href="#aloqa">Aloqa</a>
+        </nav>
+        <div class="header-right">
+            <button class="btn-staff" onclick="openStaffPanel()">🚚 Zakazlar</button>
+            <div class="header-phones">
+                <a href="tel:+998787777797">+998 78 777 77 97</a>
+                <a href="tel:+998772727797">+998 77 272 77 97</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="bubbles">
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+        </div>
+
+        <h1>TETSU WATER</h1>
+        <p>Eng zamonaviy filtrlash texnologiyasi asosida tozalangan, tabiiy minerallarga boy sof ichimlik suvi zavodi.</p>
+        <div class="price-badge">💧 10 litr suv narxi — atigi 3 000 so'm (100L = 30 000 so'm)</div>
+        <a href="#mahsulotlar" class="btn-main">Buyurtma berish</a>
+
+        <svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+            <defs>
+                <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+            </defs>
+            <g class="parallax">
+                <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(240, 249, 255, 0.7)" />
+                <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(240, 249, 255, 0.5)" />
+                <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(240, 249, 255, 0.3)" />
+                <use xlink:href="#gentle-wave" x="48" y="7" fill="#f0f9ff" />
+            </g>
+        </svg>
+    </section>
+
+    <section class="section">
+        <!-- MIJOZ UCHUN JONLI ZAKAZ HOLATI VA BAHOLASH OYNASI -->
+        <div class="active-order-banner" id="clientOrderTracker">
+            <h3 style="color: var(--primary); font-size: 1.4rem;">📦 Sizning buyurtmangiz (<span id="trackOrderId"></span>)</h3>
+            <p id="trackOrderDetails" style="margin-top: 6px; font-weight: 600; color: #4a6fa5;"></p>
+            <div id="trackOrderStatus" class="status-pill status-new">⏳ Buyurtma yuborildi. Operator tasdiqlashi kutilmoqda...</div>
+            
+            <!-- Zakaz bajarilganda chiqadigan 1 dan 5 gacha baholash -->
+            <div id="ratingSection" style="display: none; margin-top: 10px;">
+                <p style="font-weight: 700; color: var(--dark);">Xizmatimizni 1 dan 5 gacha baholang:</p>
+                <div class="rating-stars">
+                    <button class="star-btn" onclick="sendRating(1)">⭐ 1</button>
+                    <button class="star-btn" onclick="sendRating(2)">⭐ 2</button>
+                    <button class="star-btn" onclick="sendRating(3)">⭐ 3</button>
+                    <button class="star-btn" onclick="sendRating(4)">⭐ 4</button>
+                    <button class="star-btn" onclick="sendRating(5)">⭐ 5</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mahsulotlar" style="padding-top: 30px;">
+            <h2 class="section-title">Suv Hajmlari va Narxlar</h2>
+            <p class="section-subtitle">O'zingizga qulay hajmni tanlang (10 litr = 3 000 so'm)</p>
+            <div class="products-grid" id="productsContainer"></div>
+        </div>
+
+        <div class="calculator-box" id="kalkulyator">
+            <div class="calc-info">
+                <h3>💧 Suv Kalkulyatori</h3>
+                <p>Sizga boshqa hajmdagi suv kerakmi? Litr miqdorini kiriting va umumiy narxni darhol hisoblang.</p>
+            </div>
+            <div class="calc-controls">
+                <label for="litrInput">Kerakli hajmni kiriting (litr):</label>
+                <input type="number" id="litrInput" value="100" min="1" oninput="calculatePrice()">
+                <div class="calc-result" id="calcResult">Jami: 30 000 so'm</div>
+                <button class="btn-main" style="width: 100%;" onclick="orderCustom()">Shu hajmni buyurtma qilish</button>
+            </div>
+        </div>
+
+        <div class="contact-section" id="aloqa">
+            <h2 class="section-title">Murojaat uchun telefonlar</h2>
+            <p class="section-subtitle">Buyurtma berish yoki hamkorlik masalalari bo'yicha qo'ng'iroq qiling</p>
+            <div class="phone-cards">
+                <a href="tel:+998787777797" class="phone-card">
+                    <span>Asosiy raqam (Call-markaz)</span>
+                    <strong>📞 +998 78 777 77 97</strong>
+                </a>
+                <a href="tel:+998772727797" class="phone-card">
+                    <span>Qo'shimcha raqam</span>
+                    <strong>📞 +998 77 272 77 97</strong>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 <strong>Tetsu Water</strong>. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <!-- Mijoz Buyurtma Modal Oynasi -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h3>Buyurtma berish</h3>
+            <p id="selectedPackage" style="font-weight: 700; color: #0077b6; margin-bottom: 10px; font-size: 0.95rem;"></p>
+            <form id="orderForm" onsubmit="submitOrder(event)">
+                <input type="text" id="clientName" placeholder="Ismingiz" required>
+                <input type="tel" id="clientPhone" placeholder="Telefon raqamingiz (+998...)" required>
+                <input type="text" id="clientAddress" placeholder="Yetkazib berish manzili (yoki xaritadan tanlang)" required>
+                
+                <div class="map-actions">
+                    <button type="button" class="btn-geo" id="geoBtn" onclick="findMeNow()">
+                        📍 Turgan joyimni aniqlash
+                    </button>
+                    <button type="button" class="btn-geo" onclick="chooseAnotherPlace()">
+                        🗺 Boshqa joyni tanlash
+                    </button>
+                </div>
+
+                <div class="search-box">
+                    <input type="text" id="mapSearchInput" placeholder="Manzilni yozing (masalan: Sergeli, Uzumzor)" onkeydown="if(event.key==='Enter'){event.preventDefault();searchOnMap();}">
+                    <button type="button" onclick="searchOnMap()">Qidirish</button>
+                </div>
+
+                <p class="map-hint" id="geoStatus">💡 Xaritadan kerakli joyni bosing yoki belgini suring:</p>
+                <div id="orderMap"></div>
+
+                <button type="submit" id="submitBtn" class="btn-order">Buyurtmani tasdiqlash</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ZAKAZLAR PANELI (PIN-KOD: 1987) -->
+    <div class="modal" id="staffModal">
+        <div class="modal-content" style="max-width: 600px;">
+            <span class="close-btn" onclick="closeStaffModal()">&times;</span>
+            <h3>🚚 Zakazlar bo'limi</h3>
+            
+            <div id="staffLoginBox">
+                <input type="password" id="staffPinInput" placeholder="PIN-kodni kiriting" onkeydown="if(event.key==='Enter'){loginStaff();}">
+                <button class="btn-order" style="margin-top: 8px;" onclick="loginStaff()">Kirish</button>
+            </div>
+
+            <div id="staffOrdersBox" style="display: none;">
+                <div style="display: flex; justify-content: flex-end; margin-bottom: 12px;">
+                    <button class="btn-geo" style="flex: none; padding: 6px 12px;" onclick="renderStaffOrders()">🔄 Yangilash</button>
+                </div>
+                <div id="staffOrdersList" style="max-height: 420px; overflow-y: auto;"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function loadLeaflet() {
+            const base = "https://" + "unpkg.com" + "/leaflet@1.9.4/dist/";
+            const css = document.createElement("link");
+            css.rel = "stylesheet";
+            css.href = base + "leaflet.css";
+            document.head.appendChild(css);
+
+            const script = document.createElement("script");
+            script.src = base + "leaflet.js";
+            document.head.appendChild(script);
+        })();
+
+        const BOT_TOKEN = "9143050234:AAFGG4Udo77mEF86-NCDVkcSOFXKtMlW5w0"; 
+        const CHAT_IDS = ["937935144", "7872913614", "7984427079"];
+
+        const DB_URL = "https://" + "kvdb.io" + "/A9kP7xM2vR8nL4qW9zT1yB/tetsu_orders";
+
+        const TASHKENT_CENTER_LAT = 41.311151;
+        const TASHKENT_CENTER_LON = 69.279737;
+
+        const pricePerLiter = 300;
+        const volumes = [50, 100, 150, 200, 250, 300, 350, 400];
+        const container = document.getElementById('productsContainer');
+
+        let currentVolume = 0;
+        let currentPrice = 0;
+        let selectedLat = TASHKENT_CENTER_LAT; 
+        let selectedLon = TASHKENT_CENTER_LON;
+        let hasChosenOnMap = false;
+        let isStaffLoggedIn = false;
+
+        let map = null;
+        let marker = null;
+
+        function formatNumber(num) {
+            return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+        }
+
+        volumes.forEach(vol => {
+            const totalPrice = vol * pricePerLiter;
+            const card = document.createElement('div');
+            card.className = 'card';
+            card.innerHTML = `
+                <div class="water-drop-icon">💧</div>
+                <h3>${vol} litr</h3>
+                <div class="rate">10 litr × 3 000 so'm</div>
+                <div class="price">${formatNumber(totalPrice)} so'm</div>
+                <button class="btn-order" onclick="openModal(${vol}, ${totalPrice})">Buyurtma berish</button>
+            `;
+            container.appendChild(card);
+        });
+
+        function calculatePrice() {
+            const litr = document.getElementById('litrInput').value;
+            const total = (litr > 0 ? litr : 0) * pricePerLiter;
+            document.getElementById('calcResult').innerText = `Jami: ${formatNumber(total)} so'm`;
+        }
+
+        function orderCustom() {
+            const litr = document.getElementById('litrInput').value;
+            if (litr <= 0) {
+                alert("Iltimos, kamida 1 litr kiriting!");
+                return;
+            }
+            openModal(litr, litr * pricePerLiter);
+        }
+
+        function initMap() {
+            if (typeof L === 'undefined') {
+                setTimeout(initMap, 250);
+                return;
+            }
+            if (!map) {
+                map = L.map('orderMap').setView([TASHKENT_CENTER_LAT, TASHKENT_CENTER_LON], 12);
+                const tileUrl = "https://{s}.tile." + "openstreetmap.org" + "/{z}/{x}/{y}.png";
+                L.tileLayer(tileUrl, {
+                    attribution: '© OpenStreetMap'
+                }).addTo(map);
+
+                marker = L.marker([TASHKENT_CENTER_LAT, TASHKENT_CENTER_LON], { draggable: true }).addTo(map);
+
+                marker.on('dragend', function() {
+                    const pos = marker.getLatLng();
+                    updateCoordinates(pos.lat, pos.lng);
+                });
+
+                map.on('click', function(e) {
+                    marker.setLatLng(e.latlng);
+                    updateCoordinates(e.latlng.lat, e.latlng.lng);
+                });
+            }
+            setTimeout(() => {
+                map.invalidateSize();
+                map.setView([TASHKENT_CENTER_LAT, TASHKENT_CENTER_LON], 12);
+                marker.setLatLng([TASHKENT_CENTER_LAT, TASHKENT_CENTER_LON]);
+            }, 200);
+        }
+
+        function chooseAnotherPlace() {
+            const searchInput = document.getElementById('mapSearchInput');
+            searchInput.focus();
+            document.getElementById('geoStatus').innerText = "👆 Tepaga manzil nomini yozib qidiring yoki xaritadan bosing!";
+        }
+
+        async function searchOnMap() {
+            const query = document.getElementById('mapSearchInput').value.trim();
+            if (!query) return;
+
+            const status = document.getElementById('geoStatus');
+            status.innerText = "⏳ Qidirilmoqda...";
+
+            try {
+                const searchUrl = "https://nominatim." + "openstreetmap.org" + `/search?format=json&q=${encodeURIComponent(query + " Toshkent")}&limit=1`;
+                const res = await fetch(searchUrl);
+                const results = await res.json();
+
+                if (results && results.length > 0) {
+                    const lat = parseFloat(results[0].lat);
+                    const lon = parseFloat(results[0].lon);
+                    if (map && marker) {
+                        map.setView([lat, lon], 15);
+                        marker.setLatLng([lat, lon]);
+                    }
+                    updateCoordinates(lat, lon);
+                } else {
+                    status.innerText = "❌ Joy topilmadi. Xaritani surib qo'lda belgilang.";
+                }
+            } catch (e) {
+                status.innerText = "❌ Qidiruvda xatolik. Xaritadan qo'lda belgilang.";
+            }
+        }
+
+        async function updateCoordinates(lat, lon) {
+            selectedLat = lat;
+            selectedLon = lon;
+            hasChosenOnMap = true;
+
+            const status = document.getElementById('geoStatus');
+            status.innerText = `✅ Tanlangan nuqta: ${lat.toFixed(5)}, ${lon.toFixed(5)}`;
+
+            try {
+                const nomUrl = "https://nominatim." + "openstreetmap.org" + `/reverse?format=json&lat=${lat}&lon=${lon}&accept-language=uz`;
+                const res = await fetch(nomUrl);
+                const data = await res.json();
+                if (data && data.display_name) {
+                    const shortAddr = data.display_name.split(',').slice(0, 3).join(',');
+                    document.getElementById('clientAddress').value = shortAddr;
+                }
+            } catch (err) {
+                if (!document.getElementById('clientAddress').value) {
+                    document.getElementById('clientAddress').value = `Xaritadan tanlandi (${lat.toFixed(4)}, ${lon.toFixed(4)})`;
+                }
+            }
+        }
+
+        function openModal(vol, price) {
+            currentVolume = vol;
+            currentPrice = price;
+            hasChosenOnMap = false;
+            document.getElementById('selectedPackage').innerText = `Tanlangan hajm: ${vol} litr — ${formatNumber(price)} so'm`;
+            document.getElementById('orderModal').style.display = 'flex';
+            initMap();
+            setTimeout(findMeNow, 400);
+        }
+
+        function closeModal() {
+            document.getElementById('orderModal').style.display = 'none';
+        }
+
+        function findMeNow() {
+            const btn = document.getElementById('geoBtn');
+            const status = document.getElementById('geoStatus');
+            
+            if (!navigator.geolocation) {
+                status.innerText = "💡 Toshkent xaritasi. Qidiruvga manzilingizni yozing yoki xaritadan bosing:";
+                return;
+            }
+
+            btn.innerText = "⏳ Aniqlanmoqda...";
+            status.innerText = "📍 Joylashuvga ruxsat bering (Razreshit)...";
+
+            navigator.geolocation.getCurrentPosition(
+                (position) => {
+                    const lat = position.coords.latitude;
+                    const lon = position.coords.longitude;
+                    const isUzbekistan = (lat >= 37.0 && lat <= 45.6 && lon >= 55.9 && lon <= 73.2);
+
+                    if (!isUzbekistan) {
+                        btn.innerText = "📍 Turgan joyimni aniqlash";
+                        status.innerText = "💡 Toshkent xaritasi. Qidiruvga manzilingizni yozing yoki xaritadan bosing:";
+                        return;
+                    }
+                    
+                    btn.innerText = "✅ Joyingiz topildi!";
+                    if (map && marker) {
+                        map.setView([lat, lon], 16);
+                        marker.setLatLng([lat, lon]);
+                    }
+                    updateCoordinates(lat, lon);
+                },
+                () => {
+                    btn.innerText = "📍 Turgan joyimni aniqlash";
+                    status.innerText = "💡 Xaritadan kerakli joyni bosing yoki yuqoridan qidiring:";
+                },
+                { enableHighAccuracy: true, timeout: 8000, maximumAge: 0 }
+            );
+        }
+
+        async function notifyTelegram(text) {
+            const apiUrl = "https://api." + "telegram.org" + "/bot" + BOT_TOKEN + "/sendMessage";
+            const requests = CHAT_IDS.map(id => 
+                fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        chat_id: id,
+                        text: text,
+                        parse_mode: 'Markdown'
+                    })
+                })
+            );
+            const responses = await Promise.all(requests);
+            return responses.some(r => r.ok);
+        }
+
+        async function fetchAllOrders() {
+            let localOrders = JSON.parse(localStorage.getItem("tetsu_all_orders") || "[]");
+            try {
+                const res = await fetch(DB_URL);
+                if (res.ok) {
+                    const cloudOrders = await res.json();
+                    if (Array.isArray(cloudOrders)) {
+                        localStorage.setItem("tetsu_all_orders", JSON.stringify(cloudOrders));
+                        return cloudOrders;
+                    }
+                }
+            } catch (e) {}
+            return localOrders;
+        }
+
+        async function saveAllOrders(ordersList) {
+            localStorage.setItem("tetsu_all_orders", JSON.stringify(ordersList));
+            try {
+                await fetch(DB_URL, {
+                    method: 'POST',
+                    body: JSON.stringify(ordersList)
+                });
+            } catch (e) {}
+        }
+
+        async function submitOrder(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('clientName').value;
+            const phone = document.getElementById('clientPhone').value;
+            const address = document.getElementById('clientAddress').value;
+            const submitBtn = document.getElementById('submitBtn');
+            const orderId = "Z" + Math.floor(1000 + Math.random() * 9000);
+            const mapLink = hasChosenOnMap ? ("https://www." + "google.com" + "/maps?q=" + selectedLat + "," + selectedLon) : "";
+
+            submitBtn.disabled = true;
+            submitBtn.innerText = "Yuborilmoqda...";
+
+            let message = `💧 *YANGI BUYURTMA #${orderId} (TETSU WATER)*\n\n` +
+                          `👤 *Mijoz:* ${name}\n` +
+                          `📞 *Telefon:* ${phone}\n` +
+                          `📍 *Manzil:* ${address}\n` +
+                          `🛢 *Hajm:* ${currentVolume} litr\n` +
+                          `💰 *Jami summa:* ${formatNumber(currentPrice)} so'm\n\n` +
+                          `_Holatni o'zgartirish uchun shu xabarga Reply (Otvet) qilib "Qabul" yoki "Bordi" deb yozing._`;
+
+            if (mapLink) {
+                message += `\n🗺 *Xarita:* [Lokatsiyani ochish](${mapLink})`;
+            }
+
+            try {
+                const sentToTg = await notifyTelegram(message);
+                if (!sentToTg) {
+                    alert("Telegramga ulanishda xatolik. Botga Start bosilganini tekshiring.");
+                    return;
+                }
+
+                const newOrderObj = {
+                    orderId: orderId,
+                    name: name,
+                    phone: phone,
+                    address: address,
+                    volume: currentVolume,
+                    price: currentPrice,
+                    mapLink: mapLink,
+                    status: "new",
+                    time: new Date().toLocaleTimeString('uz-UZ', {hour: '2-digit', minute:'2-digit'})
+                };
+
+                const allOrders = await fetchAllOrders();
+                allOrders.unshift(newOrderObj);
+                await saveAllOrders(allOrders.slice(0, 50));
+
+                localStorage.setItem("tetsu_my_order", JSON.stringify({
+                    orderId: orderId,
+                    volume: currentVolume,
+                    price: currentPrice,
+                    status: "new",
+                    rated: false
+                }));
+                renderClientTracker();
+
+                document.getElementById('orderForm').reset();
+                closeModal();
+                document.getElementById('clientOrderTracker').scrollIntoView({ behavior: 'smooth' });
+            } catch (error) {
+                alert("Internet bilan aloqa uzildi. Qaytadan urinib ko'ring.");
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerText = "Buyurtmani tasdiqlash";
+            }
+        }
+
+        function renderClientTracker() {
+            const raw = localStorage.getItem("tetsu_my_order");
+            if (!raw) return;
+
+            const order = JSON.parse(raw);
+            const box = document.getElementById('clientOrderTracker');
+            const idSpan = document.getElementById('trackOrderId');
+            const details = document.getElementById('trackOrderDetails');
+            const statusPill = document.getElementById('trackOrderStatus');
+            const ratingSec = document.getElementById('ratingSection');
+
+            box.style.display = 'block';
+            idSpan.innerText = "#" + order.orderId;
+            details.innerText = `${order.volume} litr suv — ${formatNumber(order.price)} so'm`;
+
+            if (order.status === "new") {
+                statusPill.className = "status-pill status-new";
+                statusPill.innerText = "⏳ Buyurtma yuborildi. Operator tasdiqlashi kutilmoqda...";
+                ratingSec.style.display = "none";
+            } else if (order.status === "accepted") {
+                statusPill.className = "status-pill status-accepted";
+                statusPill.innerText = "✅ Zakazingiz qabul qilindi! 24 soat ichida yetkazib beramiz 🚚";
+                ratingSec.style.display = "none";
+            } else if (order.status === "done") {
+                statusPill.className = "status-pill status-done";
+                statusPill.innerText = "🎉 Sizning buyurtmangiz bajarildi!";
+                if (!order.rated) {
+                    ratingSec.style.display = "block";
+                } else {
+                    ratingSec.style.display = "none";
+                    statusPill.innerText = `🎉 Sizning buyurtmangiz bajarildi! Bahoingiz: ${"⭐".repeat(order.stars)} (${order.stars}/5)`;
+                }
+            }
+        }
+
+        async function sendRating(stars) {
+            const raw = localStorage.getItem("tetsu_my_order");
+            if (!raw) return;
+            const order = JSON.parse(raw);
+
+            order.rated = true;
+            order.stars = stars;
+            localStorage.setItem("tetsu_my_order", JSON.stringify(order));
+            renderClientTracker();
+
+            const starIcons = "⭐".repeat(stars);
+            await notifyTelegram(`📊 *MIJOZ BAHOSI (#${order.orderId})*\n\nBaho: ${starIcons} (*${stars} / 5*)`);
+            alert(`Rahmat! ${stars} ballik bahoingiz qabul qilindi.`);
+        }
+
+        // TELEGRAMDAN "BORDI" YOKI "QABUL" YOZILGANINI AVTOMATIK O'QISH
+        async function checkTelegramReplies() {
+            try {
+                const lastUpdateId = Number(localStorage.getItem("tetsu_tg_offset") || "0");
+                const url = "https://api." + "telegram.org" + "/bot" + BOT_TOKEN + "/getUpdates?offset=" + (lastUpdateId + 1);
+                const res = await fetch(url);
+                if (!res.ok) return;
+                const data = await res.json();
+                if (!data.ok || !data.result || data.result.length === 0) return;
+
+                let allOrders = await fetchAllOrders();
+                let changed = false;
+
+                for (const upd of data.result) {
+                    localStorage.setItem("tetsu_tg_offset", upd.update_id);
+                    const msg = upd.message;
+                    if (!msg || !msg.text) continue;
+
+                    const senderId = String(msg.from.id);
+                    if (!CHAT_IDS.includes(senderId)) continue;
+
+                    const txt = msg.text.trim().toLowerCase();
+                    let targetOrderId = null;
+
+                    // Agar zakaz xabariga Reply (Otvet) qilib yozilgan bo'lsa, o'sha zakaz ID sini oladi
+                    if (msg.reply_to_message && msg.reply_to_message.text) {
+                        const match = msg.reply_to_message.text.match(/#(Z\d{4})/);
+                        if (match) targetOrderId = match[1];
+                    }
+
+                    // Agar oddiy yozilgan bo'lsa, eng oxirgi yopilmagan zakazni topadi
+                    if (!targetOrderId) {
+                        const openOrder = allOrders.find(o => o.status !== "done");
+                        if (openOrder) targetOrderId = openOrder.orderId;
+                    }
+
+                    if (!targetOrderId) continue;
+                    const idx = allOrders.findIndex(o => o.orderId === targetOrderId);
+                    if (idx === -1) continue;
+
+                    if (txt.includes("bordi") || txt.includes("yetkazildi") || txt.includes("bajarildi")) {
+                        if (allOrders[idx].status !== "done") {
+                            allOrders[idx].status = "done";
+                            changed = true;
+                            await notifyTelegram(`✅ *#${targetOrderId}* zakazi Telegram orqali yopildi. Saytda mijozga *"Sizning buyurtmangiz bajarildi"* va baholash chiqarildi.`);
+                        }
+                    } else if (txt.includes("qabul")) {
+                        if (allOrders[idx].status === "new") {
+                            allOrders[idx].status = "accepted";
+                            changed = true;
+                            await notifyTelegram(`🟡 *#${targetOrderId}* zakazi qabul qilindi. Saytda mijozga *"24 soat ichida yetkazib beramiz"* chiqarildi.`);
+                        }
+                    }
+                }
+
+                if (changed) {
+                    await saveAllOrders(allOrders);
+                }
+            } catch (e) {}
+        }
+
+        // Har 4 soniyada ham Telegram javoblarini, ham zakaz holatini tekshirish
+        async function syncClientOrderStatus() {
+            await checkTelegramReplies();
+
+            const raw = localStorage.getItem("tetsu_my_order");
+            if (!raw) return;
+            const myOrder = JSON.parse(raw);
+            if (myOrder.status === "done") return;
+
+            const allOrders = await fetchAllOrders();
+            const found = allOrders.find(o => o.orderId === myOrder.orderId);
+            if (found && found.status !== myOrder.status) {
+                myOrder.status = found.status;
+                localStorage.setItem("tetsu_my_order", JSON.stringify(myOrder));
+                renderClientTracker();
+            }
+        }
+
+        setInterval(syncClientOrderStatus, 4000);
+        renderClientTracker();
+
+        // ==========================================
+        // ZAKAZLAR PANELI (PIN-KOD: 1987)
+        // ==========================================
+        function openStaffPanel() {
+            document.getElementById('staffModal').style.display = 'flex';
+            if (isStaffLoggedIn) {
+                renderStaffOrders();
+            }
+        }
+
+        function closeStaffModal() {
+            document.getElementById('staffModal').style.display = 'none';
+        }
+
+        function loginStaff() {
+            const pin = document.getElementById('staffPinInput').value;
+            if (pin !== "1987") {
+                alert("Noto'g'ri PIN-kod!");
+                return;
+            }
+            isStaffLoggedIn = true;
+            document.getElementById('staffLoginBox').style.display = 'none';
+            document.getElementById('staffOrdersBox').style.display = 'block';
+            renderStaffOrders();
+        }
+
+        async function renderStaffOrders() {
+            const listDiv = document.getElementById('staffOrdersList');
+            listDiv.innerHTML = "<p style='text-align:center;'>Yuklanmoqda...</p>";
+
+            const ordersList = await fetchAllOrders();
+            if (ordersList.length === 0) {
+                listDiv.innerHTML = "<p style='text-align:center; color:#6c757d;'>Hozircha yangi buyurtmalar yo'q.</p>";
+                return;
+            }
+
+            listDiv.innerHTML = "";
+            ordersList.forEach(o => {
+                const isClosed = o.status === "done";
+                const card = document.createElement('div');
+                card.className = "staff-order-card" + (isClosed ? " closed-order" : "");
+                
+                let statusText = "🆕 Yangi zakaz";
+                if (o.status === "accepted") statusText = "🟡 Qabul qilindi (24 soat ichida)";
+                if (o.status === "done") statusText = "✅ Bordi / Bajarildi";
+
+                let actionBtns = "";
+                if (o.status === "new") {
+                    actionBtns = `<div class="staff-btns">
+                        <button class="btn-accept" onclick="updateOrderStatus('${o.orderId}', 'accepted')">🟡 Qabul qilindi (24 soat)</button>
+                        <button class="btn-done" onclick="updateOrderStatus('${o.orderId}', 'done')">✅ Bordi (Yopish)</button>
+                    </div>`;
+                } else if (o.status === "accepted") {
+                    actionBtns = `<div class="staff-btns">
+                        <button class="btn-done" onclick="updateOrderStatus('${o.orderId}', 'done')">✅ Bordi (Yetkazildi / Yopish)</button>
+                    </div>`;
+                }
+
+                card.innerHTML = `
+                    <div style="display:flex; justify-content:space-between; font-weight:800; color:var(--primary);">
+                        <span>#${o.orderId} — ${o.volume} litr (${formatNumber(o.price)} so'm)</span>
+                        <span>${o.time || ""}</span>
+                    </div>
+                    <p style="font-size:14px; margin:4px 0;">👤 <b>${o.name}</b> | 📞 <a href="tel:${o.phone}">${o.phone}</a></p>
+                    <p style="font-size:13px; color:#333;">📍 ${o.address} ${o.mapLink ? `<a href="${o.mapLink}" target="_blank">[Xarita]</a>` : ""}</p>
+                    <p style="font-size:13px; font-weight:700; margin-top:6px;">Holat: ${statusText}</p>
+                    ${actionBtns}
+                `;
+                listDiv.appendChild(card);
+            });
+        }
+
+        async function updateOrderStatus(orderId, newStatus) {
+            const allOrders = await fetchAllOrders();
+            const idx = allOrders.findIndex(o => o.orderId === orderId);
+            if (idx !== -1) {
+                allOrders[idx].status = newStatus;
+                await saveAllOrders(allOrders);
+            }
+
+            if (newStatus === "accepted") {
+                await notifyTelegram(`🟡 *ZAKAZ QABUL QILINDI (#${orderId})*\nMijozga "24 soat ichida yetkazib beramiz" xabari ko'rsatildi.`);
+            } else {
+                await notifyTelegram(`✅ *ZAKAZ BAJARILDI / YOPILDI (#${orderId})*\nSaytda mijozga "Sizning buyurtmangiz bajarildi" va 1-5 baholash oynasi ochildi.`);
+            }
+
+            renderStaffOrders();
+        }
+    </script>
+</body>
+</html>
